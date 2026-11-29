@@ -1,6 +1,6 @@
 # VoidProbe After Onset Detection: Why We’re Opening Track A
 
-![XPT_Track_A_opening_xD](../img/XPT_Track_A_opening_xD.png)
+![XPT_Track_A_opening_xD](../../img/XPT_Track_A_opening_xD.png)
 
 Suppose we give both detector candidates the same signal and both correctly identify sample 400. That is exactly when we changed a parameter in the simulated system. Gate 1 counts both estimates as hits. Now we want to describe how the change unfolded. One algorithm follows the episode to sample 1380. The other follows it to sample 1734. **Will they recover the same geometry from the same event?**
 
