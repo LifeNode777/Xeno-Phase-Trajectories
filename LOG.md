@@ -128,3 +128,9 @@
 - **GPT/Qwen track.** On November 27, commit `9362a2c` added the [Local Prediction-Error Onset Detector README](sim/GATE_1/GPT_QWEN_line/README.md). This line uses nearby reference states to forecast how the trajectory will move next. The current v0.4 candidate estimates onset when the observed motion repeatedly departs from a supported six-step forecast.
 - **Common evaluation.** Both tracks address the same question: can the detector localise the physical intervention from the observable trajectory alone while controlling false alarms on unchanged trials? Both use the [Gate 1 evaluator v1.1](sim/GATE_1/evaluator.py) and the same archived [`spectral` and `cusum_lv` baselines](sim/GATE_1/runs/2026-11-20-baseline-repair/SUMMARY.md), with results compared per system and noise level.
 - **Status.** Both development tracks are now documented on `main`. Formal Gate 1 status for both tracks: `NOT_EVALUATED`.
+
+## 2026-11-29: Track A opens alongside Gate 1 — geometry after onset detection
+- **Action.** Opened `sim/TRACK_A/` and published [VoidProbe After Onset Detection: Why We’re Opening Track A](sim/TRACK_A/Why_We%E2%80%99re_Opening_Track_A.md).
+- **Exploratory result.** Across eight Duffing trajectories, onset was fixed at sample 400. All four geometry components met the stability criteria with the longer windows. With the shorter windows, only *onset* and *deformation* met them.
+- **Next step.** Vary the window boundaries on fresh Duffing trajectories, then compare each perturbed oscillator with its undisturbed twin using matched windows. Can ordinary motion produce the same four-component signature?
+- **Status.** Track A is open. Both Gate 1 detector candidates remain `NOT_EVALUATED`.
