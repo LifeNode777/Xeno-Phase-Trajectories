@@ -134,3 +134,15 @@
 - **Exploratory result.** Across eight Duffing trajectories, onset was fixed at sample 400. All four geometry components met the stability criteria with the longer windows. With the shorter windows, only *onset* and *deformation* met them.
 - **Next step.** Vary the window boundaries on fresh Duffing trajectories, then compare each perturbed oscillator with its undisturbed twin using matched windows. Can ordinary motion produce the same four-component signature?
 - **Status.** Track A is open. Both Gate 1 detector candidates remain `NOT_EVALUATED`.
+
+## 2026-12-05: Gate 1 — paired comparison of four onset detectors
+- **Execution.** Compared `spectral`, `cusum_lv`, GPT/Qwen v0.4 and Grok v0.4 on identical held-out Duffing and Rössler recordings at two noise levels. Candidate thresholds were set on separate calibration data before evaluation.
+- **Result.** Spectral hit 155/160 Duffing interventions at each noise level, with no control alarms. On Rössler, variance CUSUM hit 114/160 and 100/160. GPT/Qwen abstained on 577/640 intervention recordings; Grok alarmed on 395/640 controls. Neither prototype displaced the stronger classical reference.
+- **Status.** Exploratory comparison completed. Formal Gate 1 validation remains open.
+- **Evidence.** [Run report, figure and reproducibility archive](sim/GATE_1/runs/2026-12-05-paired-detector-comparison/README.md).
+
+## 2026-12-05: Track A — can ordinary Duffing motion mimic deformation?
+- **Execution.** Compared 32 triplets, each with a reference, a forcing-switch run and an untouched comparison run. Analysis started at sample 400 in both fixed windows.
+- **Result.** The switched run was farther from the reference in 30/32 short windows and 31/32 long windows, with 30 triplets holding that ranking in both. The score ranges overlapped in both windows; in triplet 10, the untouched run ranked higher in both.
+- **Decision.** Keep deformation as a candidate feature, not as evidence of intervention on its own. Next: test whether geometry adds information beyond simpler signal features measured on the same intervals.
+- **Evidence.** [Track A report and run artifacts](sim/TRACK_A/Duffing_32_Triplets.md).
