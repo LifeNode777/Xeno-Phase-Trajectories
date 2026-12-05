@@ -1,0 +1,17 @@
+{
+  "method": "qwen_gpt_v04",
+  "train_samples": 160,
+  "reference_samples": 256,
+  "horizon": 6,
+  "required_errors": 4,
+  "neighbours": 5,
+  "err_k": 6.0,
+  "radius_q": 0.95,
+  "min_coverage": 0.8,
+  "max_lag": 24,
+  "min_dim": 2,
+  "max_dim": 6,
+  "fnn_points": 160,
+  "fnn_tol": 10.0,
+  "fnn_frac": 0.05
+}

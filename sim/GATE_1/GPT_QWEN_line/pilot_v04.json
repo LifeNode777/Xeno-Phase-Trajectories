@@ -1,0 +1,1356 @@
+{
+  "seed": 20261109,
+  "n_per_batch": 8,
+  "rows": [
+    {
+      "system": "NLSE_A",
+      "role": "control",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 891
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 268
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.25,
+        "fa_hi": 0.5907301208974108,
+        "no_transition": 0.75,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "NLSE_A",
+      "role": "control",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1189
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.125,
+        "fa_hi": 0.4708948057698615,
+        "no_transition": 0.875,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "NLSE_A",
+      "role": "transition",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 644
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 675
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 840
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 476
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 880
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 610
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 578
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 499
+        }
+      ],
+      "t_true": [
+        639,
+        663,
+        837,
+        472,
+        877,
+        607,
+        575,
+        495
+      ],
+      "t_det": [
+        642,
+        667,
+        840,
+        476,
+        880,
+        617,
+        577,
+        499
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "median_abs_err_Tc": 0.109375,
+        "frac_onset": 1.0,
+        "frac_no_verdict": 0.0,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "NLSE_A",
+      "role": "transition",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 644
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 740
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 477
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 888
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 664
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 585
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 500
+        }
+      ],
+      "t_true": [
+        639,
+        663,
+        837,
+        472,
+        877,
+        607,
+        575,
+        495
+      ],
+      "t_det": [
+        644,
+        676,
+        848,
+        485,
+        889,
+        617,
+        586,
+        500
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.625,
+          "lo": 0.30573785458380187,
+          "hi": 0.863158240538479
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.625,
+          "lo": 0.30573785458380187,
+          "hi": 0.863158240538479
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.625,
+          "lo": 0.30573785458380187,
+          "hi": 0.863158240538479
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.625,
+          "lo": 0.30573785458380187,
+          "hi": 0.863158240538479
+        },
+        "median_abs_err_Tc": 0.3125,
+        "frac_onset": 0.875,
+        "frac_no_verdict": 0.125,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "NLSE_P",
+      "role": "control",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 333
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.125,
+        "fa_hi": 0.4708948057698615,
+        "no_transition": 0.875,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "NLSE_P",
+      "role": "control",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 739
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.125,
+        "fa_hi": 0.4708948057698615,
+        "no_transition": 0.875,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "NLSE_P",
+      "role": "transition",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 818
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 841
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 505
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 874
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 665
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 554
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 669
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 856
+        }
+      ],
+      "t_true": [
+        788,
+        839,
+        504,
+        865,
+        660,
+        553,
+        652,
+        847
+      ],
+      "t_det": [
+        797,
+        843,
+        506,
+        875,
+        665,
+        555,
+        658,
+        856
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 1.0,
+          "lo": 0.6755843804891231,
+          "hi": 1.0
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.75,
+          "lo": 0.40926987910258916,
+          "hi": 0.9285223111419724
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.875,
+          "lo": 0.5291051942301386,
+          "hi": 0.9775830911367038
+        },
+        "median_abs_err_Tc": 0.21875,
+        "frac_onset": 1.0,
+        "frac_no_verdict": 0.0,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "NLSE_P",
+      "role": "transition",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 882
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 763
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 629
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 667
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 566
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 670
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 935
+        }
+      ],
+      "t_true": [
+        788,
+        839,
+        504,
+        865,
+        660,
+        553,
+        652,
+        847
+      ],
+      "t_det": [
+        798,
+        854,
+        519,
+        876,
+        667,
+        566,
+        660,
+        858
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.375,
+          "lo": 0.13684175946152105,
+          "hi": 0.6942621454161981
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.375,
+          "lo": 0.13684175946152105,
+          "hi": 0.6942621454161981
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.25,
+          "lo": 0.07147768885802763,
+          "hi": 0.5907301208974108
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.375,
+          "lo": 0.13684175946152105,
+          "hi": 0.6942621454161981
+        },
+        "median_abs_err_Tc": 2.375,
+        "frac_onset": 0.875,
+        "frac_no_verdict": 0.0,
+        "frac_no_transition": 0.125
+      }
+    },
+    {
+      "system": "DUFFING",
+      "role": "control",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 833
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 319
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.25,
+        "fa_hi": 0.5907301208974108,
+        "no_transition": 0.75,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "DUFFING",
+      "role": "control",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 801
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 877
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.25,
+        "fa_hi": 0.5907301208974108,
+        "no_transition": 0.75,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "DUFFING",
+      "role": "transition",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 693
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 544
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1219
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 758
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 930
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 593
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 693
+        }
+      ],
+      "t_true": [
+        593,
+        558,
+        512,
+        527,
+        425,
+        761,
+        526,
+        686
+      ],
+      "t_det": [
+        597,
+        562,
+        516,
+        531,
+        431,
+        767,
+        530,
+        690
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.25,
+          "lo": 0.07147768885802763,
+          "hi": 0.5907301208974108
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.25,
+          "lo": 0.07147768885802763,
+          "hi": 0.5907301208974108
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.125,
+          "lo": 0.02241690886329617,
+          "hi": 0.4708948057698615
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.125,
+          "lo": 0.02241690886329617,
+          "hi": 0.4708948057698615
+        },
+        "median_abs_err_Tc": 3.125,
+        "frac_onset": 0.875,
+        "frac_no_verdict": 0.125,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "DUFFING",
+      "role": "transition",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 381
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 558
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 961
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 913
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1093
+        }
+      ],
+      "t_true": [
+        593,
+        558,
+        512,
+        527,
+        425,
+        761,
+        526,
+        686
+      ],
+      "t_det": [
+        603,
+        575,
+        521,
+        544,
+        445,
+        772,
+        535,
+        703
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "median_abs_err_Tc": 6.625,
+        "frac_onset": 0.625,
+        "frac_no_verdict": 0.375,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "VDP",
+      "role": "control",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 1015
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 789
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1018
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 814
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.5,
+        "fa_hi": 0.7847874731755582,
+        "no_transition": 0.5,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "VDP",
+      "role": "control",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1216
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.125,
+        "fa_hi": 0.4708948057698615,
+        "no_transition": 0.875,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "VDP",
+      "role": "transition",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 604
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1054
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 662
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 988
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 458
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 290
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 972
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 637
+        }
+      ],
+      "t_true": [
+        556,
+        895,
+        643,
+        509,
+        421,
+        889,
+        808,
+        578
+      ],
+      "t_det": [
+        559,
+        898,
+        658,
+        521,
+        437,
+        914,
+        833,
+        593
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.125,
+          "lo": 0.02241690886329617,
+          "hi": 0.4708948057698615
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.25,
+          "lo": 0.07147768885802763,
+          "hi": 0.5907301208974108
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.125,
+          "lo": 0.02241690886329617,
+          "hi": 0.4708948057698615
+        },
+        "median_abs_err_Tc": 3.40625,
+        "frac_onset": 1.0,
+        "frac_no_verdict": 0.0,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "VDP",
+      "role": "transition",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 1004
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 432
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 700
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 827
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 716
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1272
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 293
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 825
+        }
+      ],
+      "t_true": [
+        556,
+        895,
+        643,
+        509,
+        421,
+        889,
+        808,
+        578
+      ],
+      "t_det": [
+        578,
+        916,
+        662,
+        540,
+        441,
+        918,
+        837,
+        597
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "median_abs_err_Tc": 10.953125,
+        "frac_onset": 1.0,
+        "frac_no_verdict": 0.0,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "ROSSLER",
+      "role": "control",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 685
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1162
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.25,
+        "fa_hi": 0.5907301208974108,
+        "no_transition": 0.75,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "ROSSLER",
+      "role": "control",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        },
+        {
+          "status": "NO_TRANSITION",
+          "t_hat": null
+        }
+      ],
+      "metrics": {
+        "n": 8,
+        "fa_rate": 0.0,
+        "fa_hi": 0.3244156195108769,
+        "no_transition": 1.0,
+        "no_verdict": 0.0
+      }
+    },
+    {
+      "system": "ROSSLER",
+      "role": "transition",
+      "noise": 0.05,
+      "predictions": [
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 818
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1135
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 881
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 933
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        }
+      ],
+      "t_true": [
+        516,
+        719,
+        824,
+        486,
+        739,
+        823,
+        660,
+        412
+      ],
+      "t_det": [
+        542,
+        744,
+        840,
+        491,
+        753,
+        837,
+        680,
+        432
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 1.0,
+        "hit_tol1.0_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "median_abs_err_Tc": 7.890625,
+        "frac_onset": 0.5,
+        "frac_no_verdict": 0.5,
+        "frac_no_transition": 0.0
+      }
+    },
+    {
+      "system": "ROSSLER",
+      "role": "transition",
+      "noise": 0.2,
+      "predictions": [
+        {
+          "status": "ONSET",
+          "t_hat": 618
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 978
+        },
+        {
+          "status": "ONSET",
+          "t_hat": 1227
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        },
+        {
+          "status": "NO_VERDICT",
+          "t_hat": null
+        }
+      ],
+      "t_true": [
+        516,
+        719,
+        824,
+        486,
+        739,
+        823,
+        660,
+        412
+      ],
+      "t_det": [
+        555,
+        757,
+        855,
+        521,
+        772,
+        855,
+        692,
+        447
+      ],
+      "metrics": {
+        "n": 8,
+        "eligible_frac": 1.0,
+        "n_eligible": 8,
+        "oracle_ceiling_primary": 0.375,
+        "hit_tol1.0_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol1.0_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_true": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "hit_tol0.5_t_det": {
+          "rate": 0.0,
+          "lo": 0.0,
+          "hi": 0.3244156195108769
+        },
+        "median_abs_err_Tc": 15.25,
+        "frac_onset": 0.375,
+        "frac_no_verdict": 0.625,
+        "frac_no_transition": 0.0
+      }
+    }
+  ]
+}
