@@ -1,0 +1,16 @@
+{
+  "method": "xpt_nn_cusum_v04",
+  "line": "GROK",
+  "m": 4,
+  "tau": 1,
+  "W": 96,
+  "stride": 4,
+  "warmup": 256,
+  "k": 0.55,
+  "h": 6.0,
+  "lag_comp": 6,
+  "knn_k": 3,
+  "min_std": 1e-8,
+  "min_cloud_points": 40,
+  "notes": "Starting values after CUSUM accumulation fix. Require calibration (Krok C) on diagnostic seed 20261108 before any confirmatory claim."
+}
