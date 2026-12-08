@@ -4,6 +4,8 @@ In one of the XPT tests, a simulated oscillator changed how it was moving. Measu
 
 That case, triplet 10 in the original Duffing experiment, prompted a more useful question. If a simple measurement and a more elaborate one disagree, what happens when we make them look at exactly the same samples? [Original Track A report](https://github.com/LifeNode777/Xeno-Phase-Trajectories/blob/14b3b4a598719f16ec89264418e4aef0e94a15b1/sim/TRACK_A/Duffing_32_Triplets.md)
 
+![XPT_Track-A_duffing](../../img/XPT_Track-A_duffing.png)
+
 ## Two ways to look at the same motion
 
 Each trial contained three simulated runs. One served as a reference. Another continued under the same driving force. In the third, the driving force increased at sample 400. Small differences in starting conditions and random disturbances meant that even the untouched run could drift away from the reference.
